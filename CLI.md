@@ -35,7 +35,7 @@ EX :
 EX :  
   
     python CLI.py -project story3 -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk
->- 如果不帶 `-apk`和 `-test-apk`參數的話將直接進行測試  
+**如果不帶 `-apk`和 `-test-apk`參數的話將直接進行測試**  
   
 - Server端已有apk和test_apk檔案時  
 ![test_with_apk](https://i.imgur.com/sxzKnq4.png)  
@@ -57,8 +57,8 @@ EX :
   
     python CLI.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk  
   
->- 條件參數後面允許多個條件  
->- 沒有用到的條件參數可以不用輸入
+**條件參數後面允許多個條件**  
+**沒有用到的條件參數可以不用輸入**
   
 + 查詢裝置狀態
   
