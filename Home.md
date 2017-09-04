@@ -21,7 +21,7 @@ EX :
 | -address      | IP                 |
   
 格式:  
->`python CLI.py -address <IP>`
+>python CLI.py -address <IP>
   
 EX :  
   
@@ -36,12 +36,12 @@ EX :
 | -test-apk     | apk_test_file      |
   
 格式:  
->`python CLI.py -project <test_project_name> -apk <apk_file> -test-apk <apk_test_file>`
+>python CLI.py -project <test_project_name> -apk <apk_file> -test-apk <apk_test_file>
   
 EX :  
   
     python CLI.py -project story3 -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk
-如果不帶 `-apk`和 `-test-apk`參數的話將直接進行測試  
+>- 如果不帶 `-apk`和 `-test-apk`參數的話將直接進行測試  
   
 - Server端已有apk和test_apk檔案時  
 ![test_with_apk](https://i.imgur.com/sxzKnq4.png)  
