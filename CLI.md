@@ -21,7 +21,7 @@ EX :
 | -address      | IP                 |
   
 格式:  
-**python CLI.py -address <IP>**
+**python CLI.py -address \<IP\>**
   
 EX :  
   
@@ -36,7 +36,7 @@ EX :
 | -test-apk     | apk_test_file      |
   
 格式:  
-**python CLI.py -project <test_project_name> -apk <apk_file> -test-apk <apk_test_file>**
+**python CLI.py -project \<test_project_name\> -apk \<apk_file\> -test-apk \<apk_test_file\>**
   
 EX :  
   
