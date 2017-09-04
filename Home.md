@@ -37,7 +37,7 @@ EX :
     python CLI.py -project story3 -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk
 如果不帶 `-apk`和 `-test-apk`參數的話將直接進行測試  
   
-- Server端已經有apk和test_apk檔案時  
+- Server端已有apk和test_apk檔案時  
 ![test_with_apk](https://i.imgur.com/sxzKnq4.png)  
   
 - Server端未有apk和test_apk檔案時  
