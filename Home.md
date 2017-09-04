@@ -36,10 +36,12 @@ EX :
   
     python CLI.py -project story3 -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk
 如果不帶 `-apk`和 `-test-apk`參數的話將直接進行測試  
-若Server端已經有apk和test_apk檔案時:  
-![test_with_apk](https://www.dropbox.com/s/ucurrr9g70yl6uu/test_apk.tiff?dl=0)  
-若Server端未有apk和test_apk檔案時:  
-![test_no_apk](https://www.dropbox.com/s/213tjkcvzhlm9wb/test_no_apk.tiff?dl=0)  
+  
+- Server端已經有apk和test_apk檔案時  
+![test_with_apk](https://i.imgur.com/sxzKnq4.png)  
+  
+- Server端未有apk和test_apk檔案時  
+![test_no_apk](https://i.imgur.com/lFegtjr.png)  
   
 + 加入條件
   
@@ -51,9 +53,10 @@ EX :
 | -display      | Density            |
 | -arch         | CPU                |
   
+- 條件參數後面允許多個條件  
 EX :  
   
-    python CLI.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk
+    python CLI.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk  
   
 + 查詢裝置狀態
   
@@ -74,3 +77,9 @@ EX :
 EX :  
   
     python CLI.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk -v
+
+- 預設  
+![show_default](https://i.imgur.com/3UE1Z9j.png)  
+  
+- -v, --verbose:  
+![show_verbose](https://i.imgur.com/b617ZmD.png)
