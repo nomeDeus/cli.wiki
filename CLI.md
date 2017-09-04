@@ -37,10 +37,10 @@ EX :
     python CLI.py -project story3 -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk
 **如果不使用 `-apk`、 `-test-apk`參數的話將直接進行測試**  
   
-- _Server端已有apk和test_apk檔案時_  
+- **Server端已有apk和test_apk檔案時**  
 ![test_with_apk](https://i.imgur.com/sxzKnq4.png)  
   
-- _Server端未有apk和test_apk檔案時_  
+- **Server端未有apk和test_apk檔案時**  
 ![test_no_apk](https://i.imgur.com/lFegtjr.png)  
   
 + 加入條件
@@ -81,8 +81,8 @@ EX :
   
     python CLI.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk -v
 
-- _預設_  
+- **預設**  
 ![show_default](https://i.imgur.com/3UE1Z9j.png)  
   
-- _-v, --verbose_  
+- **-v, --verbose**  
 ![show_verbose](https://i.imgur.com/b617ZmD.png)
