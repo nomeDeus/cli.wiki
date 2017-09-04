@@ -1,6 +1,8 @@
 # 如何使用
-### python 執行 CLI.py
-    python CLI.py  
+### 先以 Python 執行 Server
+    python __init__.py  
+### 再以 python 執行 CLI.py 並夾帶參數
+    python CLI.py <argument>  
 
 + 查詢指令功能
   
@@ -33,6 +35,11 @@ EX :
 EX :  
   
     python CLI.py -project story3 -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk
+如果不帶 `-apk`和 `-test-apk`參數的話將直接進行測試  
+若Server端已經有apk和test_apk檔案時:  
+![test_with_apk](https://www.dropbox.com/s/ucurrr9g70yl6uu/test_apk.tiff?dl=0)  
+若Server端未有apk和test_apk檔案時:  
+![test_no_apk](https://www.dropbox.com/s/213tjkcvzhlm9wb/test_no_apk.tiff?dl=0)  
   
 + 加入條件
   
