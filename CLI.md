@@ -2,7 +2,7 @@
 ### 先以 Python 執行 Server
     python __init__.py  
 ### 再以 python 執行 CLI.py 並夾帶參數
-    python CLI.py \<argument\> \<param\>  
+    python CLI.py <argument> <param>  
 
 + 查詢指令功能
   
