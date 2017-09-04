@@ -62,7 +62,6 @@ EX :
   
 |    argument   |       param        | 
 | :------------ |:-------------------|
-| -q  --quiet   |                    |
 | -v  --verbose |                    |
   
 EX :  
