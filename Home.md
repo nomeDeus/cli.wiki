@@ -1,3 +1,4 @@
+Welcome to the nomeDeus wiki!
 # 如何使用
 ### 先以 Python 執行 Server
     python __init__.py  
