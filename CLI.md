@@ -57,7 +57,7 @@ EX :
   
     python CLI.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk  
   
-P.S.:
+備註:
 1. 條件參數後面允許多個條件 (如: -os 4.0 5.0 6.0 7.0)  
 2. 沒有用到的條件參數可以不用輸入  
   
