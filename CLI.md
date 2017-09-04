@@ -20,9 +20,6 @@ EX :
 | :------------ |:-------------------|
 | -address      | IP                 |
   
-格式:  
-**python CLI.py -address \<IP\>**
-  
 EX :  
   
     python CLI.py -address 127.0.0.1:5000
@@ -34,9 +31,6 @@ EX :
 | -project      | test project name  |
 | -apk          | apk_file           |
 | -test-apk     | apk_test_file      |
-  
-格式:  
-**python CLI.py -project \<test_project_name\> -apk \<apk_file\> -test-apk \<apk_test_file\>**
   
 EX :  
   
@@ -58,9 +52,6 @@ EX :
 | -devicetype   | Board Specification|
 | -display      | Density            |
 | -arch         | CPU                |
-  
-格式:  
-**python CLI.py \<argument 1\> \<param 1\> ... \<param n\> \<argument n\> \<param 1\> ... \<param n\>**  
 
 EX :  
   
