@@ -70,19 +70,3 @@ EX :
 EX :  
   
     python CLI.py -status
-  
-+ 顯示方式 (不輸入為預設)
-  
-|    argument   |       param        | 
-| :------------ |:-------------------|
-| -v  --verbose |                    |
-  
-EX :  
-  
-    python CLI.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk -v
-
-- **預設**  
-![show_default](https://i.imgur.com/3UE1Z9j.png)  
-  
-- **-v, --verbose**  
-![show_verbose](https://i.imgur.com/b617ZmD.png)
