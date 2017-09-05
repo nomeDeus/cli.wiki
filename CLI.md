@@ -6,9 +6,9 @@
 
 + 查詢指令功能
   
-|    argument   |       param        | 
-| :------------ |:-------------------|
-| -h  --help    |                    |
+|     param     |
+| :------------ |
+| -h  --help    |
   
 EX :  
   
@@ -16,9 +16,9 @@ EX :
   
 + 更改Server的IP位置
   
-|    argument   |       param        | 
-| :------------ |:-------------------|
-| -address      | IP                 |
+|     param     |
+| :------------ |
+| -address      |
   
 EX :  
   
@@ -26,11 +26,11 @@ EX :
   
 + 測試專案 / apk檔 / test_apk檔
   
-|    argument   |       param        | 
-| :------------ |:-------------------|
-| -project      | test project name  |
-| -apk          | apk_file           |
-| -test-apk     | apk_test_file      |
+|     param     |
+| :------------ |
+| -project      |
+| -apk          |
+| -test-apk     |
   
 EX :  
   
@@ -45,13 +45,13 @@ EX :
   
 + 加入條件
   
-|    argument   |       param        | 
-| :------------ |:-------------------|
-| -os           | Android release    |
-| -api          | API Level          |
-| -devicetype   | Board Specification|
-| -display      | Density            |
-| -arch         | CPU                |
+|     param     |
+| :------------ |
+| -os           |
+| -api          |
+| -devicetype   |
+| -display      |
+| -arch         |
 
 EX :  
   
@@ -63,9 +63,9 @@ EX :
   
 + 查詢裝置狀態
   
-|    argument   |       param        | 
-| :------------ |:-------------------|
-| -status       |                    |
+|     param     |
+| :------------ |
+| -status       |
   
 EX :  
   
