@@ -7,7 +7,7 @@
 + 查詢指令功能
   
 |     param     |
-| :------------ |
+| :-----------  |
 | -h  --help    |
   
 EX :  
@@ -17,8 +17,8 @@ EX :
 + 更改Server的IP位置
   
 |     param     |
-| :------------ |
-| -address      |
+| :-----------  |
+|-addr --address|
   
 EX :  
   
@@ -27,10 +27,10 @@ EX :
 + 測試專案 / apk檔 / test_apk檔
   
 |     param     |
-| :------------ |
-| -project      |
-| -apk          |
-| -test-apk     |
+| :-----------  |
+| -p --project  |
+| -a --apk      |
+| -t --test-apk |
   
 EX :  
   
@@ -46,7 +46,7 @@ EX :
 + 加入條件
   
 |     param     |
-| :------------ |
+| :-----------  |
 | -os           |
 | -api          |
 | -devicetype   |
@@ -65,7 +65,7 @@ EX :
   
 |     param     |
 | :------------ |
-| -status       |
+| -s --status   |
   
 EX :  
   
