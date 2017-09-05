@@ -24,9 +24,9 @@ EX :
 | :-----------  |
 |-addr --address|
   
-EX :  
-  
-    python CLI.py --address 127.0.0.1:5000
+EX :
+   
+    python CLI.py --address 192.168.1.1:5000
 **備註:**  
 IP預設為 127.0.0.1:5000
   
