@@ -22,7 +22,7 @@ EX :
   
 EX :  
   
-    python CLI.py -address 127.0.0.1:5000
+    python CLI.py --address 127.0.0.1:5000
   
 + 測試專案 / apk檔 / test_apk檔
   
@@ -34,8 +34,8 @@ EX :
   
 EX :  
   
-    python CLI.py -project story3 -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk
-**如果不使用 `-apk`、 `-test-apk`參數的話將直接進行測試**  
+    python CLI.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
+**如果不使用 `--apk`、 `--test-apk`參數的話將直接進行測試**  
   
 - **Server端已有apk和test_apk檔案時**  
 ![test_with_apk](https://i.imgur.com/sxzKnq4.png)  
@@ -69,4 +69,4 @@ EX :
   
 EX :  
   
-    python CLI.py -status
+    python CLI.py --status
