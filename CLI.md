@@ -9,7 +9,7 @@
     python CLI.py <argument> <param>  
 
 ### **參數列表**
-+ `-h, --help` - 顯示此列表
++ `-h, --help` - 查詢指令功能
 + `-addr, --address` - 設定IP位址
 + `-p, --project` - 設定專案名稱
 + `-a, --apk` - 附帶主程式
@@ -33,7 +33,7 @@ EX :
   
     python CLI.py -h
   
-### 更改Server的IP位置
+### 設定IP位址
   
 |     param     |
 | :-----------  |
