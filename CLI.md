@@ -8,21 +8,6 @@
   
     python CLI.py <argument> <param>  
 
-### **參數列表**
-+ `-h, --help` - 查詢指令功能
-+ `-addr, --address` - 設定IP位址
-+ `-p, --project` - 設定專案名稱
-+ `-a, --apk` - 附帶主程式
-+ `-t, --test-apk` - 附帶測試腳本
-+ `-s, --status` - 顯示裝置狀態
-
-### **條件**
-+ `-os` - 設定Andoird版本條件
-+ `-api` - 設定API Level條件
-+ `-devicetype` - 設定裝置種類條件
-+ `-display` - 設定螢幕大小條件
-+ `-arch` - 設定處理器條件
-
 ### 查詢指令功能
   
 |     param     |
