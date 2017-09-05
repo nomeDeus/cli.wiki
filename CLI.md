@@ -1,10 +1,10 @@
 # **事前準備**
-以 Python 執行 Server  
+### Python 執行 Server  
   
     python __init__.py  
 
-### **使用**
-以 python 執行 CLI.py 並使用參數  
+# **使用**
+### python 執行 CLI.py 並使用參數  
   
     python CLI.py <argument> <param>  
 
