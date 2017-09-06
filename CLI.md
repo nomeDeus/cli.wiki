@@ -11,7 +11,7 @@
 ### 選項  
   
     $ python CLI.py -h  
-    usage: CLI.py [options] [args]
+    usage: python CLI.py [options] [args]
 
     optional arguments:
       -h, --help                                show this help message and exit
