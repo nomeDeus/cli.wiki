@@ -26,7 +26,7 @@
       -arch ARCH [ARCH ...]                     CPU
       -s, --status                              Show devices status  
 
-### 查詢指令功能
+### 查詢指令功能 (結果如上)
   
 |    options    |
 | :-----------  |
