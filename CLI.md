@@ -62,11 +62,8 @@ EX :
     python CLI.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
 **如果不使用 `--apk`、 `--test-apk`參數的話將直接進行測試**  
   
-- **Server端已有apk和test_apk檔案時**  
-![test_with_apk](https://i.imgur.com/sxzKnq4.png)  
-  
-- **Server端未有apk和test_apk檔案時**  
-![test_no_apk](https://i.imgur.com/lFegtjr.png)  
+**備註:**  
+  如果Server端沒有已上傳的apk和test_apk檔案時，測試將不會執行 
   
 ### 加入條件
   
