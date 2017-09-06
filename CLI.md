@@ -6,11 +6,11 @@
 # **使用**
 ### python 執行 CLI.py 並使用參數  
   
-    python CLI.py <argument> <param>  
+    python CLI.py [OPTIONS] [ARGS]  
 
 ### 查詢指令功能
   
-|     param     |
+|    options    |
 | :-----------  |
 | -h  --help    |
   
@@ -20,7 +20,7 @@ EX :
   
 ### 設定IP位址
   
-|     param     |
+|    options    |
 | :-----------  |
 |-addr --address|
   
@@ -32,7 +32,7 @@ IP預設為 127.0.0.1:5000
   
 ### 測試專案 / apk檔 / test_apk檔
   
-|     param     |
+|    options    |
 | :-----------  |
 | -p --project  |
 | -a --apk      |
@@ -51,7 +51,7 @@ EX :
   
 ### 加入條件
   
-|     param     |
+|    options    |
 | :-----------  |
 | -os           |
 | -api          |
@@ -69,7 +69,7 @@ EX :
   
 ### 查詢裝置狀態
   
-|     param     |
+|    options    |
 | :------------ |
 | -s --status   |
   
