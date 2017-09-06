@@ -46,7 +46,7 @@ EX :
    
     python CLI.py --address 192.168.1.1:5000
 **備註:**  
-格式為: **IP Address:Port**  
+格式為 **IP Address:Port**  
 IP預設為 127.0.0.1:5000
   
 ### 測試專案 / apk檔 / test_apk檔
