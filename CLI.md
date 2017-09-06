@@ -1,12 +1,30 @@
 # **事前準備**
 ### Python 執行 Server  
   
-    python __init__.py  
+    $ python __init__.py
 
-# **使用**
+# **用法**
 ### python 執行 CLI.py 並使用參數  
   
-    python CLI.py [OPTIONS] [ARGS]  
+    $ python CLI.py [options] [args]
+  
+### 選項  
+  
+    $ python CLI.py -h  
+    usage: CLI.py [options] [args]
+
+    optional arguments:
+      -h, --help                                show this help message and exit
+      -addr ADDRESS, --address ADDRESS          Host IP address
+      -p PROJECT, --project PROJECT             Test project name
+      -a APK, --apk APK                         Application APK
+      -t TEST_APK, --test-apk TEST_APK          Test application APK
+      -os OS [OS ...]                           Android release
+      -api API [API ...]                        API Level
+      -devicetype DEVICETYPE [DEVICETYPE ...]   Board Specifications
+      -display DISPLAY [DISPLAY ...]            Density
+      -arch ARCH [ARCH ...]                     CPU
+      -s, --status                              Show devices status  
 
 ### 查詢指令功能
   
@@ -28,6 +46,7 @@ EX :
    
     python CLI.py --address 192.168.1.1:5000
 **備註:**  
+格式為: **IP Address:Port**  
 IP預設為 127.0.0.1:5000
   
 ### 測試專案 / apk檔 / test_apk檔
