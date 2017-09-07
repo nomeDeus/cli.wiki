@@ -1,4 +1,14 @@
 # **事前準備**
+### 安裝pyCli套件  
+  
+- 使用**pip**安裝  
+  
+      $ pip install pyCLI  
+  
+- 從gitHub上下載  
+  
+      $ git clone git://github.com/whilp/cli.git
+  
 ### Python 執行 Server  
   
     $ python __init__.py
