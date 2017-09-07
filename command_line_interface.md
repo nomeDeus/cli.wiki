@@ -14,14 +14,14 @@
     $ python __init__.py
 
 # **用法**
-### python 執行 CLI.py 並使用參數  
+### python 執行 command_line_interface.py 並使用參數  
   
-    $ python CLI.py [options] [args]
+    $ python command_line_interface.py [options] [args]
   
 ### 選項  
   
-    $ python CLI.py -h  
-    usage: python CLI.py [options] [args]
+    $ python command_line_interface.py -h  
+    usage: python command_line_interface.py [options] [args]
 
     optional arguments:
       -h, --help                                show this help message and exit
@@ -44,7 +44,7 @@
   
 EX :  
   
-    python CLI.py -h
+    python command_line_interface.py -h
   
 ### 設定IP位址
   
@@ -54,7 +54,7 @@ EX :
   
 EX :
    
-    python CLI.py --address 192.168.1.1:5000
+    python command_line_interface.py --address 192.168.1.1:5000
 **備註:**  
 格式為 **IP Address:Port**  
 IP預設為 127.0.0.1:5000
@@ -69,11 +69,11 @@ IP預設為 127.0.0.1:5000
   
 EX :  
   
-    python CLI.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
+    python command_line_interface.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
 **如果不使用 `--apk`、 `--test-apk`參數的話將直接進行測試**  
   
 **備註:**  
-  如果Server端沒有已上傳的apk和test_apk檔案時，測試將不會執行 
+  Server會去偵測有沒有此專案名稱的資料夾，如果沒有，測試將不會執行 
   
 ### 加入條件
   
@@ -87,7 +87,7 @@ EX :
 
 EX :  
   
-    python CLI.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk  
+    python command_line_interface.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk  
   
 **備註:**  
 **1. 允許多個參數 (如: -os 4.0 5.0 6.0 7.0 -api 24 25)**  
@@ -101,4 +101,4 @@ EX :
   
 EX :  
   
-    python CLI.py --status
+    python command_line_interface.py --status
