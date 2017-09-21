@@ -14,14 +14,14 @@
     $ python __init__.py
 
 # **用法**
-### python 執行 name.py 並使用參數  
+### python 執行 scaleout-cli.py 並使用參數  
   
-    $ python name.py [options] [args]
+    $ python scaleout-cli.py [options] [args]
   
 ### 選項  
   
-    $ python name.py -h  
-    usage: python name.py [options] [args]
+    $ python scaleout-cli.py -h  
+    usage: python scaleout-cli.py [options] [args]
 
     optional arguments:
       -h, --help                                show this help message and exit
@@ -44,7 +44,7 @@
   
 EX :  
   
-    python name.py -h
+    python scaleout-cli.py -h
   
 ### 設定IP位址
   
@@ -54,7 +54,7 @@ EX :
   
 EX :
    
-    python name.py --address 192.168.1.1:5000
+    python scaleout-cli.py --address 192.168.1.1:5000
 **備註:**  
 格式為 **IP Address:Port**  
 IP預設為 127.0.0.1:5000
@@ -69,7 +69,7 @@ IP預設為 127.0.0.1:5000
   
 EX :  
   
-    python name.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
+    python scaleout-cli.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
 **如果不使用 `--apk`、 `--test-apk`參數的話將直接進行測試**  
   
 **備註:**  
@@ -87,7 +87,7 @@ EX :
 
 EX :  
   
-    python name.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk  
+    python scaleout-cli.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk  
   
 **備註:**  
 **1. 允許多個參數 (如: -os 4.0 5.0 6.0 7.0 -api 24 25)**  
@@ -101,4 +101,4 @@ EX :
   
 EX :  
   
-    python name.py --status
+    python scaleout-cli.py --status
