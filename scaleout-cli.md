@@ -29,6 +29,9 @@
       -p PROJECT, --project PROJECT             Test project name
       -a APK, --apk APK                         Application APK
       -t TEST_APK, --test-apk TEST_APK          Test application APK
+      --small                                   Small test project size
+      --medium                                  Medium test project size
+      --large                                   Large test project size
       -os OS [OS ...]                           Android release
       -api API [API ...]                        API Level
       -devicetype DEVICETYPE [DEVICETYPE ...]   Board Specifications
@@ -101,4 +104,16 @@ EX :
   
 EX :  
   
-    python scaleout-cli.py --status
+    python scaleout-cli.py --status  
+  
+### 指定Test大小
+  
+|    options    |
+| :------------ |
+|    --small    |
+|    --medium   |
+|    --large    |
+  
+EX :  
+  
+    python scaleout-cli.py --small
